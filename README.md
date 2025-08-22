@@ -27,3 +27,12 @@ Con los datos aquí publicados, he comprobado que entre 2017 y 2018 dos diputado
 Interesa ahora comparar los currículums de 2017 con los de 2025, para todos aquellos diputados que sigan en activo, o que tengan cargos públicos de responsabilidad en otras instituciones.
 
 Se deja como ejercicio al lector. 😉
+
+# Cómo
+
+Sugiero:
+
+- Desde CLI, convetir HTML → TXT en bucle con `html2text` o similar.
+- Hacer un `diff`.
+- Alimentar ChatGPT o la API de OpenAI con el diff.
+- Have fun!
